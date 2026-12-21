@@ -1,0 +1,80 @@
+/* Resume fonts (SIL OFL 1.1, licences in /fonts/licences). Built by backend/tools/build_fonts.py.
+   A file only downloads when a resume uses that font and weight. */
+@font-face { font-family: "PF Poppins"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/poppins-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Poppins"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Poppins"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/poppins-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Poppins"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/poppins-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Poppins"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/poppins-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Poppins"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/poppins-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/inter-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/inter-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/inter-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/inter-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/inter-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Inter"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/inter-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/roboto-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/roboto-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/roboto-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/roboto-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/roboto-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Roboto"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/roboto-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/opensans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/opensans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/opensans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/opensans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/opensans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Open Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/opensans-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/lato-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/lato-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/lato-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/lato-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/lato-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Lato"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/lato-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/montserrat-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/montserrat-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/montserrat-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/montserrat-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/montserrat-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Montserrat"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/montserrat-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Source Sans 3"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/sourcesans3-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Nunito Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/nunitosans-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/worksans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/worksans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/worksans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/worksans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/worksans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Work Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/worksans-800.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/dmsans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/dmsans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/dmsans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/dmsans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/dmsans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF DM Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/dmsans-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/manrope-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/manrope-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/manrope-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/manrope-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/manrope-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Manrope"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/manrope-800.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF IBM Plex Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/ibmplexsans-800.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-300.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-400.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-500.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-600.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-700.woff2") format("woff2"); }
+@font-face { font-family: "PF Plus Jakarta Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("/fonts/plusjakartasans-800.woff2") format("woff2"); }

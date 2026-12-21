@@ -1,0 +1,36 @@
+# --- secrets: never commit ---------------------------------------------------
+backend/.env
+backend/.secret_key
+frontend/.env.local
+*.pem
+
+# --- installed packages and caches (start.bat recreates them) -----------------
+backend/.venv/
+frontend/node_modules/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- local data ---------------------------------------------------------------
+backend/*.db
+backend/*.db-journal
+
+# frontend/dist IS committed on purpose: the built site runs with Python only, no Node needed.
+
+# --- editor / AI tool folders and design references (not part of the app) ----
+.claude/
+.21st/
+.impeccable/
+.taste-skill/
+*.jpg
+!frontend/public/**/*.jpg
+!frontend/dist/**/*.jpg
+!backend/app/**/*.jpg
+*.png
+!frontend/public/**/*.png
+!frontend/dist/**/*.png
+!backend/app/**/*.png
+/protein-bars.html
+/Neha_Verma_Resume.pdf
+/Riya_Sharma_Resume.pdf
